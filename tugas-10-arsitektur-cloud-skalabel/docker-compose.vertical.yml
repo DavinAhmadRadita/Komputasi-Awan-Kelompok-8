@@ -1,0 +1,13 @@
+services:
+  app_vertical:
+    build: ./app
+    environment:
+      - INSTANCE_ID=app-vertical-1
+      - PORT=8000
+    ports:
+      - "8080:8000"
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1G
